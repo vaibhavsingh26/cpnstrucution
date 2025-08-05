@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BuildRight Construction - Quality Building Materials</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-hammer"></i>
+                <span>BuildRight</span>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#products" class="nav-link">Products</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Quality Building Materials</h1>
+            <p>Your trusted partner for all construction needs. Premium materials, competitive prices, reliable service.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">View Products</a>
+                <a href="#contact" class="btn btn-secondary">Get Quote</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="construction-animation">
+                <i class="fas fa-building"></i>
+                <i class="fas fa-truck"></i>
+                <i class="fas fa-tools"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <p>High-quality building materials for your construction projects</p>
+            
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="bricks">Bricks</button>
+                <button class="category-btn" data-category="cement">Cement</button>
+                <button class="category-btn" data-category="steel">Steel</button>
+                <button class="category-btn" data-category="sand">Sand</button>
+            </div>
+
+            <div class="products-grid">
+                <!-- Bricks -->
+                <div class="product-card" data-category="bricks">
+                    <div class="product-image">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Red Bricks</h3>
+                        <p>High-quality clay bricks for strong foundations</p>
+                        <div class="product-price">₹8.50 per piece</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bricks">
+                    <div class="product-image">
+                        <i class="fas fa-cubes"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Concrete Blocks</h3>
+                        <p>Durable concrete blocks for walls</p>
+                        <div class="product-price">₹45.00 per block</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Cement -->
+                <div class="product-card" data-category="cement">
+                    <div class="product-image">
+                        <i class="fas fa-drum"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Portland Cement</h3>
+                        <p>Premium grade cement for construction</p>
+                        <div class="product-price">₹320.00 per bag</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="cement">
+                    <div class="product-image">
+                        <i class="fas fa-drum-steelpan"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>White Cement</h3>
+                        <p>High-quality white cement for finishing</p>
+                        <div class="product-price">₹450.00 per bag</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Steel -->
+                <div class="product-card" data-category="steel">
+                    <div class="product-image">
+                        <i class="fas fa-grip-lines"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>TMT Steel Bars</h3>
+                        <p>Thermo-mechanically treated steel bars</p>
+                        <div class="product-price">₹65.00 per kg</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="steel">
+                    <div class="product-image">
+                        <i class="fas fa-grip-lines-vertical"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>Steel Wire Mesh</h3>
+                        <p>Reinforcement wire mesh for concrete</p>
+                        <div class="product-price">₹85.00 per sq ft</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Sand -->
+                <div class="product-card" data-category="sand">
+                    <div class="product-image">
+                        <i class="fas fa-circle"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>River Sand</h3>
+                        <p>Clean river sand for construction</p>
+                        <div class="product-price">₹1,200.00 per truck</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="sand">
+                    <div class="product-image">
+                        <i class="fas fa-circle"></i>
+                    </div>
+                    <div class="product-info">
+                        <h3>M-Sand</h3>
+                        <p>Manufactured sand for concrete</p>
+                        <div class="product-price">₹1,000.00 per truck</div>
+                        <button class="add-to-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About BuildRight</h2>
+                    <p>With over 15 years of experience in the construction industry, BuildRight has been providing high-quality building materials to contractors, builders, and homeowners across the region.</p>
+                    <p>We pride ourselves on:</p>
+                    <ul>
+                        <li><i class="fas fa-check"></i> Quality assurance on all products</li>
+                        <li><i class="fas fa-check"></i> Competitive pricing</li>
+                        <li><i class="fas fa-check"></i> Timely delivery</li>
+                        <li><i class="fas fa-check"></i> Expert consultation</li>
+                    </ul>
+                </div>
+                <div class="about-stats">
+                    <div class="stat">
+                        <h3>500+</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3>1000+</h3>
+                        <p>Projects Completed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>15+</h3>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <p>Get in touch for quotes, orders, or any inquiries</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>123 Construction Lane, Building District, City - 123456</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@buildright.com</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone" required>
+                    </div>
+                    <div class="form-group">
+                        <select id="product" name="product">
+                            <option value="">Select Product (Optional)</option>
+                            <option value="bricks">Bricks</option>
+                            <option value="cement">Cement</option>
+                            <option value="steel">Steel</option>
+                            <option value="sand">Sand</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cartModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <div class="cart-total">
+                <h3>Total: ₹<span id="cartTotal">0</span></h3>
+            </div>
+            <button class="btn btn-primary" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>BuildRight</h3>
+                    <p>Your trusted partner for quality building materials.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#products">Bricks</a></li>
+                        <li><a href="#products">Cement</a></li>
+                        <li><a href="#products">Steel</a></li>
+                        <li><a href="#products">Sand</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 BuildRight Construction. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 
